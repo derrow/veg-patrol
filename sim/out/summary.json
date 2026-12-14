@@ -1,0 +1,63 @@
+{
+ "circuits": 31,
+ "structures": 1269,
+ "segments": 75,
+ "spans": 1238,
+ "patrols": 640,
+ "media": 5596,
+ "findings": 434,
+ "crews": 4,
+ "work_orders": 210,
+ "agent_actions": 2644,
+ "risk_levels": {
+  "low": 75,
+  "medium": 0,
+  "high": 0,
+  "critical": 0
+ },
+ "findings_by_category": {
+  "vegetation_encroachment": 284,
+  "vegetation_fall_in": 64,
+  "insulator": 27,
+  "conductor": 7,
+  "hardware_damage": 34,
+  "structure": 5,
+  "row_access": 13
+ },
+ "findings_by_status": {
+  "triaged": 121,
+  "resolved": 274,
+  "assigned": 18,
+  "in_progress": 2,
+  "dismissed": 19
+ },
+ "work_orders_by_status": {
+  "verified": 190,
+  "in_progress": 2,
+  "dispatched": 17,
+  "draft": 1
+ },
+ "network": {
+  "circuits": 31,
+  "structures": 1269,
+  "spans": 1238,
+  "segments": 75,
+  "line_miles": 70.0,
+  "by_kv_miles": {
+   "69": 46.6,
+   "138": 23.4
+  },
+  "matched_structures_pct": 87.7
+ },
+ "config": {
+  "bbox": [
+   -86.66,
+   39.05,
+   -86.4,
+   39.25
+  ],
+  "start": "2026-06-01",
+  "days": 197,
+  "seed": 7
+ }
+}

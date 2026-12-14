@@ -1,0 +1,2563 @@
+[
+ {
+  "date": "2026-06-01",
+  "segments_by_risk": {
+   "low": 73,
+   "medium": 2,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 18,
+  "open_work_orders": 2,
+  "mean_tree_height_ft": 47.09,
+  "flown_patrols": 3
+ },
+ {
+  "date": "2026-06-02",
+  "segments_by_risk": {
+   "low": 71,
+   "medium": 2,
+   "high": 0,
+   "critical": 2
+  },
+  "open_findings": 41,
+  "open_work_orders": 7,
+  "mean_tree_height_ft": 47.12,
+  "flown_patrols": 3
+ },
+ {
+  "date": "2026-06-03",
+  "segments_by_risk": {
+   "low": 71,
+   "medium": 2,
+   "high": 0,
+   "critical": 2
+  },
+  "open_findings": 41,
+  "open_work_orders": 11,
+  "mean_tree_height_ft": 47.15,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-06-04",
+  "segments_by_risk": {
+   "low": 69,
+   "medium": 2,
+   "high": 0,
+   "critical": 4
+  },
+  "open_findings": 52,
+  "open_work_orders": 14,
+  "mean_tree_height_ft": 47.18,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-06-05",
+  "segments_by_risk": {
+   "low": 70,
+   "medium": 1,
+   "high": 0,
+   "critical": 4
+  },
+  "open_findings": 52,
+  "open_work_orders": 15,
+  "mean_tree_height_ft": 47.18,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-06-06",
+  "segments_by_risk": {
+   "low": 71,
+   "medium": 1,
+   "high": 0,
+   "critical": 3
+  },
+  "open_findings": 49,
+  "open_work_orders": 14,
+  "mean_tree_height_ft": 47.01,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-06-07",
+  "segments_by_risk": {
+   "low": 68,
+   "medium": 1,
+   "high": 0,
+   "critical": 6
+  },
+  "open_findings": 79,
+  "open_work_orders": 18,
+  "mean_tree_height_ft": 47.01,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-06-08",
+  "segments_by_risk": {
+   "low": 67,
+   "medium": 2,
+   "high": 1,
+   "critical": 5
+  },
+  "open_findings": 84,
+  "open_work_orders": 20,
+  "mean_tree_height_ft": 47.01,
+  "flown_patrols": 3
+ },
+ {
+  "date": "2026-06-09",
+  "segments_by_risk": {
+   "low": 63,
+   "medium": 3,
+   "high": 1,
+   "critical": 8
+  },
+  "open_findings": 114,
+  "open_work_orders": 27,
+  "mean_tree_height_ft": 47.04,
+  "flown_patrols": 3
+ },
+ {
+  "date": "2026-06-10",
+  "segments_by_risk": {
+   "low": 64,
+   "medium": 2,
+   "high": 1,
+   "critical": 8
+  },
+  "open_findings": 112,
+  "open_work_orders": 28,
+  "mean_tree_height_ft": 47.04,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-06-11",
+  "segments_by_risk": {
+   "low": 56,
+   "medium": 4,
+   "high": 2,
+   "critical": 13
+  },
+  "open_findings": 243,
+  "open_work_orders": 40,
+  "mean_tree_height_ft": 47.07,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-06-12",
+  "segments_by_risk": {
+   "low": 56,
+   "medium": 4,
+   "high": 2,
+   "critical": 13
+  },
+  "open_findings": 240,
+  "open_work_orders": 49,
+  "mean_tree_height_ft": 47.03,
+  "flown_patrols": 3
+ },
+ {
+  "date": "2026-06-13",
+  "segments_by_risk": {
+   "low": 55,
+   "medium": 4,
+   "high": 3,
+   "critical": 13
+  },
+  "open_findings": 247,
+  "open_work_orders": 60,
+  "mean_tree_height_ft": 47.06,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-06-14",
+  "segments_by_risk": {
+   "low": 53,
+   "medium": 4,
+   "high": 3,
+   "critical": 15
+  },
+  "open_findings": 265,
+  "open_work_orders": 64,
+  "mean_tree_height_ft": 47.08,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-06-15",
+  "segments_by_risk": {
+   "low": 53,
+   "medium": 4,
+   "high": 5,
+   "critical": 13
+  },
+  "open_findings": 265,
+  "open_work_orders": 66,
+  "mean_tree_height_ft": 47.11,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-06-16",
+  "segments_by_risk": {
+   "low": 53,
+   "medium": 4,
+   "high": 4,
+   "critical": 14
+  },
+  "open_findings": 266,
+  "open_work_orders": 69,
+  "mean_tree_height_ft": 47.13,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-06-17",
+  "segments_by_risk": {
+   "low": 54,
+   "medium": 5,
+   "high": 4,
+   "critical": 12
+  },
+  "open_findings": 264,
+  "open_work_orders": 69,
+  "mean_tree_height_ft": 47.1,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-06-18",
+  "segments_by_risk": {
+   "low": 53,
+   "medium": 6,
+   "high": 1,
+   "critical": 15
+  },
+  "open_findings": 282,
+  "open_work_orders": 69,
+  "mean_tree_height_ft": 47.12,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-06-19",
+  "segments_by_risk": {
+   "low": 54,
+   "medium": 7,
+   "high": 3,
+   "critical": 11
+  },
+  "open_findings": 277,
+  "open_work_orders": 68,
+  "mean_tree_height_ft": 46.94,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-06-20",
+  "segments_by_risk": {
+   "low": 54,
+   "medium": 6,
+   "high": 3,
+   "critical": 12
+  },
+  "open_findings": 275,
+  "open_work_orders": 69,
+  "mean_tree_height_ft": 46.96,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-06-21",
+  "segments_by_risk": {
+   "low": 54,
+   "medium": 6,
+   "high": 3,
+   "critical": 12
+  },
+  "open_findings": 281,
+  "open_work_orders": 70,
+  "mean_tree_height_ft": 46.95,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-06-22",
+  "segments_by_risk": {
+   "low": 55,
+   "medium": 6,
+   "high": 2,
+   "critical": 12
+  },
+  "open_findings": 280,
+  "open_work_orders": 73,
+  "mean_tree_height_ft": 46.94,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-06-23",
+  "segments_by_risk": {
+   "low": 55,
+   "medium": 6,
+   "high": 1,
+   "critical": 13
+  },
+  "open_findings": 282,
+  "open_work_orders": 74,
+  "mean_tree_height_ft": 46.96,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-06-24",
+  "segments_by_risk": {
+   "low": 57,
+   "medium": 6,
+   "high": 1,
+   "critical": 11
+  },
+  "open_findings": 277,
+  "open_work_orders": 73,
+  "mean_tree_height_ft": 46.71,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-06-25",
+  "segments_by_risk": {
+   "low": 57,
+   "medium": 6,
+   "high": 1,
+   "critical": 11
+  },
+  "open_findings": 277,
+  "open_work_orders": 73,
+  "mean_tree_height_ft": 46.73,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-06-26",
+  "segments_by_risk": {
+   "low": 58,
+   "medium": 6,
+   "high": 1,
+   "critical": 10
+  },
+  "open_findings": 272,
+  "open_work_orders": 70,
+  "mean_tree_height_ft": 46.69,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-06-27",
+  "segments_by_risk": {
+   "low": 58,
+   "medium": 4,
+   "high": 2,
+   "critical": 11
+  },
+  "open_findings": 274,
+  "open_work_orders": 73,
+  "mean_tree_height_ft": 46.71,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-06-28",
+  "segments_by_risk": {
+   "low": 58,
+   "medium": 4,
+   "high": 2,
+   "critical": 11
+  },
+  "open_findings": 272,
+  "open_work_orders": 72,
+  "mean_tree_height_ft": 46.71,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-06-29",
+  "segments_by_risk": {
+   "low": 58,
+   "medium": 4,
+   "high": 2,
+   "critical": 11
+  },
+  "open_findings": 273,
+  "open_work_orders": 72,
+  "mean_tree_height_ft": 46.73,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-06-30",
+  "segments_by_risk": {
+   "low": 58,
+   "medium": 4,
+   "high": 2,
+   "critical": 11
+  },
+  "open_findings": 273,
+  "open_work_orders": 73,
+  "mean_tree_height_ft": 46.75,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-07-01",
+  "segments_by_risk": {
+   "low": 59,
+   "medium": 4,
+   "high": 2,
+   "critical": 10
+  },
+  "open_findings": 267,
+  "open_work_orders": 70,
+  "mean_tree_height_ft": 46.65,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-07-02",
+  "segments_by_risk": {
+   "low": 57,
+   "medium": 4,
+   "high": 2,
+   "critical": 12
+  },
+  "open_findings": 284,
+  "open_work_orders": 75,
+  "mean_tree_height_ft": 46.67,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-07-03",
+  "segments_by_risk": {
+   "low": 58,
+   "medium": 4,
+   "high": 2,
+   "critical": 11
+  },
+  "open_findings": 284,
+  "open_work_orders": 74,
+  "mean_tree_height_ft": 46.63,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-07-04",
+  "segments_by_risk": {
+   "low": 58,
+   "medium": 4,
+   "high": 3,
+   "critical": 10
+  },
+  "open_findings": 283,
+  "open_work_orders": 74,
+  "mean_tree_height_ft": 46.65,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-07-05",
+  "segments_by_risk": {
+   "low": 58,
+   "medium": 5,
+   "high": 3,
+   "critical": 9
+  },
+  "open_findings": 280,
+  "open_work_orders": 73,
+  "mean_tree_height_ft": 46.54,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-07-06",
+  "segments_by_risk": {
+   "low": 58,
+   "medium": 6,
+   "high": 2,
+   "critical": 9
+  },
+  "open_findings": 281,
+  "open_work_orders": 73,
+  "mean_tree_height_ft": 46.56,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-07-07",
+  "segments_by_risk": {
+   "low": 57,
+   "medium": 7,
+   "high": 3,
+   "critical": 8
+  },
+  "open_findings": 281,
+  "open_work_orders": 75,
+  "mean_tree_height_ft": 46.58,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-07-08",
+  "segments_by_risk": {
+   "low": 57,
+   "medium": 7,
+   "high": 2,
+   "critical": 9
+  },
+  "open_findings": 278,
+  "open_work_orders": 73,
+  "mean_tree_height_ft": 46.55,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-07-09",
+  "segments_by_risk": {
+   "low": 57,
+   "medium": 7,
+   "high": 2,
+   "critical": 9
+  },
+  "open_findings": 278,
+  "open_work_orders": 73,
+  "mean_tree_height_ft": 46.56,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-07-10",
+  "segments_by_risk": {
+   "low": 57,
+   "medium": 7,
+   "high": 2,
+   "critical": 9
+  },
+  "open_findings": 278,
+  "open_work_orders": 75,
+  "mean_tree_height_ft": 46.57,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-07-11",
+  "segments_by_risk": {
+   "low": 58,
+   "medium": 5,
+   "high": 3,
+   "critical": 9
+  },
+  "open_findings": 274,
+  "open_work_orders": 74,
+  "mean_tree_height_ft": 46.48,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-07-12",
+  "segments_by_risk": {
+   "low": 58,
+   "medium": 5,
+   "high": 3,
+   "critical": 9
+  },
+  "open_findings": 272,
+  "open_work_orders": 74,
+  "mean_tree_height_ft": 46.46,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-07-13",
+  "segments_by_risk": {
+   "low": 58,
+   "medium": 5,
+   "high": 2,
+   "critical": 10
+  },
+  "open_findings": 272,
+  "open_work_orders": 74,
+  "mean_tree_height_ft": 46.47,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-07-14",
+  "segments_by_risk": {
+   "low": 58,
+   "medium": 5,
+   "high": 4,
+   "critical": 8
+  },
+  "open_findings": 273,
+  "open_work_orders": 74,
+  "mean_tree_height_ft": 46.48,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-07-15",
+  "segments_by_risk": {
+   "low": 59,
+   "medium": 4,
+   "high": 5,
+   "critical": 7
+  },
+  "open_findings": 269,
+  "open_work_orders": 72,
+  "mean_tree_height_ft": 46.33,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-07-16",
+  "segments_by_risk": {
+   "low": 59,
+   "medium": 4,
+   "high": 5,
+   "critical": 7
+  },
+  "open_findings": 271,
+  "open_work_orders": 72,
+  "mean_tree_height_ft": 46.34,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-07-17",
+  "segments_by_risk": {
+   "low": 59,
+   "medium": 4,
+   "high": 5,
+   "critical": 7
+  },
+  "open_findings": 268,
+  "open_work_orders": 71,
+  "mean_tree_height_ft": 46.29,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-07-18",
+  "segments_by_risk": {
+   "low": 59,
+   "medium": 5,
+   "high": 1,
+   "critical": 10
+  },
+  "open_findings": 268,
+  "open_work_orders": 72,
+  "mean_tree_height_ft": 46.27,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-07-19",
+  "segments_by_risk": {
+   "low": 59,
+   "medium": 5,
+   "high": 1,
+   "critical": 10
+  },
+  "open_findings": 270,
+  "open_work_orders": 75,
+  "mean_tree_height_ft": 46.28,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-07-20",
+  "segments_by_risk": {
+   "low": 60,
+   "medium": 6,
+   "high": 1,
+   "critical": 8
+  },
+  "open_findings": 268,
+  "open_work_orders": 76,
+  "mean_tree_height_ft": 46.04,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-07-21",
+  "segments_by_risk": {
+   "low": 60,
+   "medium": 6,
+   "high": 0,
+   "critical": 9
+  },
+  "open_findings": 269,
+  "open_work_orders": 76,
+  "mean_tree_height_ft": 46.05,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-07-22",
+  "segments_by_risk": {
+   "low": 60,
+   "medium": 7,
+   "high": 1,
+   "critical": 7
+  },
+  "open_findings": 265,
+  "open_work_orders": 74,
+  "mean_tree_height_ft": 45.92,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-07-23",
+  "segments_by_risk": {
+   "low": 61,
+   "medium": 6,
+   "high": 2,
+   "critical": 6
+  },
+  "open_findings": 264,
+  "open_work_orders": 73,
+  "mean_tree_height_ft": 45.93,
+  "flown_patrols": 3
+ },
+ {
+  "date": "2026-07-24",
+  "segments_by_risk": {
+   "low": 61,
+   "medium": 6,
+   "high": 2,
+   "critical": 6
+  },
+  "open_findings": 262,
+  "open_work_orders": 72,
+  "mean_tree_height_ft": 45.89,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-07-25",
+  "segments_by_risk": {
+   "low": 61,
+   "medium": 6,
+   "high": 3,
+   "critical": 5
+  },
+  "open_findings": 254,
+  "open_work_orders": 70,
+  "mean_tree_height_ft": 45.41,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-07-26",
+  "segments_by_risk": {
+   "low": 60,
+   "medium": 7,
+   "high": 0,
+   "critical": 8
+  },
+  "open_findings": 253,
+  "open_work_orders": 69,
+  "mean_tree_height_ft": 45.33,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-07-27",
+  "segments_by_risk": {
+   "low": 60,
+   "medium": 8,
+   "high": 0,
+   "critical": 7
+  },
+  "open_findings": 251,
+  "open_work_orders": 70,
+  "mean_tree_height_ft": 45.29,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-07-28",
+  "segments_by_risk": {
+   "low": 60,
+   "medium": 6,
+   "high": 3,
+   "critical": 6
+  },
+  "open_findings": 253,
+  "open_work_orders": 70,
+  "mean_tree_height_ft": 45.29,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-07-29",
+  "segments_by_risk": {
+   "low": 60,
+   "medium": 7,
+   "high": 3,
+   "critical": 5
+  },
+  "open_findings": 251,
+  "open_work_orders": 68,
+  "mean_tree_height_ft": 45.3,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-07-30",
+  "segments_by_risk": {
+   "low": 61,
+   "medium": 6,
+   "high": 5,
+   "critical": 3
+  },
+  "open_findings": 252,
+  "open_work_orders": 68,
+  "mean_tree_height_ft": 45.3,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-07-31",
+  "segments_by_risk": {
+   "low": 62,
+   "medium": 6,
+   "high": 4,
+   "critical": 3
+  },
+  "open_findings": 250,
+  "open_work_orders": 66,
+  "mean_tree_height_ft": 45.28,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-08-01",
+  "segments_by_risk": {
+   "low": 62,
+   "medium": 6,
+   "high": 4,
+   "critical": 3
+  },
+  "open_findings": 248,
+  "open_work_orders": 65,
+  "mean_tree_height_ft": 45.27,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-08-02",
+  "segments_by_risk": {
+   "low": 63,
+   "medium": 7,
+   "high": 2,
+   "critical": 3
+  },
+  "open_findings": 242,
+  "open_work_orders": 64,
+  "mean_tree_height_ft": 45.19,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-08-03",
+  "segments_by_risk": {
+   "low": 63,
+   "medium": 7,
+   "high": 2,
+   "critical": 3
+  },
+  "open_findings": 242,
+  "open_work_orders": 64,
+  "mean_tree_height_ft": 45.2,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-08-04",
+  "segments_by_risk": {
+   "low": 63,
+   "medium": 7,
+   "high": 2,
+   "critical": 3
+  },
+  "open_findings": 243,
+  "open_work_orders": 64,
+  "mean_tree_height_ft": 45.2,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-08-05",
+  "segments_by_risk": {
+   "low": 64,
+   "medium": 6,
+   "high": 2,
+   "critical": 3
+  },
+  "open_findings": 240,
+  "open_work_orders": 62,
+  "mean_tree_height_ft": 45.09,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-08-06",
+  "segments_by_risk": {
+   "low": 64,
+   "medium": 5,
+   "high": 3,
+   "critical": 3
+  },
+  "open_findings": 240,
+  "open_work_orders": 62,
+  "mean_tree_height_ft": 45.09,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-08-07",
+  "segments_by_risk": {
+   "low": 64,
+   "medium": 4,
+   "high": 3,
+   "critical": 4
+  },
+  "open_findings": 236,
+  "open_work_orders": 61,
+  "mean_tree_height_ft": 45.06,
+  "flown_patrols": 3
+ },
+ {
+  "date": "2026-08-08",
+  "segments_by_risk": {
+   "low": 64,
+   "medium": 5,
+   "high": 3,
+   "critical": 3
+  },
+  "open_findings": 236,
+  "open_work_orders": 61,
+  "mean_tree_height_ft": 45.07,
+  "flown_patrols": 3
+ },
+ {
+  "date": "2026-08-09",
+  "segments_by_risk": {
+   "low": 65,
+   "medium": 5,
+   "high": 1,
+   "critical": 4
+  },
+  "open_findings": 233,
+  "open_work_orders": 60,
+  "mean_tree_height_ft": 45.01,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-08-10",
+  "segments_by_risk": {
+   "low": 65,
+   "medium": 6,
+   "high": 1,
+   "critical": 3
+  },
+  "open_findings": 233,
+  "open_work_orders": 61,
+  "mean_tree_height_ft": 45.01,
+  "flown_patrols": 3
+ },
+ {
+  "date": "2026-08-11",
+  "segments_by_risk": {
+   "low": 65,
+   "medium": 6,
+   "high": 1,
+   "critical": 3
+  },
+  "open_findings": 233,
+  "open_work_orders": 61,
+  "mean_tree_height_ft": 45.01,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-08-12",
+  "segments_by_risk": {
+   "low": 65,
+   "medium": 6,
+   "high": 1,
+   "critical": 3
+  },
+  "open_findings": 233,
+  "open_work_orders": 60,
+  "mean_tree_height_ft": 45.01,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-08-13",
+  "segments_by_risk": {
+   "low": 65,
+   "medium": 6,
+   "high": 1,
+   "critical": 3
+  },
+  "open_findings": 234,
+  "open_work_orders": 60,
+  "mean_tree_height_ft": 45.01,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-08-14",
+  "segments_by_risk": {
+   "low": 65,
+   "medium": 6,
+   "high": 1,
+   "critical": 3
+  },
+  "open_findings": 232,
+  "open_work_orders": 59,
+  "mean_tree_height_ft": 45.0,
+  "flown_patrols": 2
+ },
+ {
+  "date": "2026-08-15",
+  "segments_by_risk": {
+   "low": 65,
+   "medium": 6,
+   "high": 1,
+   "critical": 3
+  },
+  "open_findings": 228,
+  "open_work_orders": 59,
+  "mean_tree_height_ft": 44.95,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-08-16",
+  "segments_by_risk": {
+   "low": 65,
+   "medium": 5,
+   "high": 1,
+   "critical": 4
+  },
+  "open_findings": 227,
+  "open_work_orders": 61,
+  "mean_tree_height_ft": 44.95,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-08-17",
+  "segments_by_risk": {
+   "low": 65,
+   "medium": 5,
+   "high": 2,
+   "critical": 3
+  },
+  "open_findings": 226,
+  "open_work_orders": 61,
+  "mean_tree_height_ft": 44.95,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-08-18",
+  "segments_by_risk": {
+   "low": 65,
+   "medium": 5,
+   "high": 3,
+   "critical": 2
+  },
+  "open_findings": 226,
+  "open_work_orders": 61,
+  "mean_tree_height_ft": 44.95,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-08-19",
+  "segments_by_risk": {
+   "low": 66,
+   "medium": 5,
+   "high": 2,
+   "critical": 2
+  },
+  "open_findings": 223,
+  "open_work_orders": 58,
+  "mean_tree_height_ft": 44.92,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-08-20",
+  "segments_by_risk": {
+   "low": 66,
+   "medium": 5,
+   "high": 2,
+   "critical": 2
+  },
+  "open_findings": 222,
+  "open_work_orders": 59,
+  "mean_tree_height_ft": 44.92,
+  "flown_patrols": 3
+ },
+ {
+  "date": "2026-08-21",
+  "segments_by_risk": {
+   "low": 67,
+   "medium": 4,
+   "high": 1,
+   "critical": 3
+  },
+  "open_findings": 220,
+  "open_work_orders": 57,
+  "mean_tree_height_ft": 44.92,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-08-22",
+  "segments_by_risk": {
+   "low": 67,
+   "medium": 4,
+   "high": 1,
+   "critical": 3
+  },
+  "open_findings": 221,
+  "open_work_orders": 58,
+  "mean_tree_height_ft": 44.92,
+  "flown_patrols": 3
+ },
+ {
+  "date": "2026-08-23",
+  "segments_by_risk": {
+   "low": 66,
+   "medium": 4,
+   "high": 1,
+   "critical": 4
+  },
+  "open_findings": 219,
+  "open_work_orders": 60,
+  "mean_tree_height_ft": 44.9,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-08-24",
+  "segments_by_risk": {
+   "low": 66,
+   "medium": 5,
+   "high": 1,
+   "critical": 3
+  },
+  "open_findings": 219,
+  "open_work_orders": 60,
+  "mean_tree_height_ft": 44.9,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-08-25",
+  "segments_by_risk": {
+   "low": 66,
+   "medium": 5,
+   "high": 2,
+   "critical": 2
+  },
+  "open_findings": 219,
+  "open_work_orders": 60,
+  "mean_tree_height_ft": 44.9,
+  "flown_patrols": 2
+ },
+ {
+  "date": "2026-08-26",
+  "segments_by_risk": {
+   "low": 66,
+   "medium": 5,
+   "high": 1,
+   "critical": 3
+  },
+  "open_findings": 216,
+  "open_work_orders": 58,
+  "mean_tree_height_ft": 44.85,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-08-27",
+  "segments_by_risk": {
+   "low": 67,
+   "medium": 4,
+   "high": 1,
+   "critical": 3
+  },
+  "open_findings": 215,
+  "open_work_orders": 57,
+  "mean_tree_height_ft": 44.85,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-08-28",
+  "segments_by_risk": {
+   "low": 67,
+   "medium": 4,
+   "high": 1,
+   "critical": 3
+  },
+  "open_findings": 213,
+  "open_work_orders": 56,
+  "mean_tree_height_ft": 44.83,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-08-29",
+  "segments_by_risk": {
+   "low": 68,
+   "medium": 4,
+   "high": 1,
+   "critical": 2
+  },
+  "open_findings": 213,
+  "open_work_orders": 58,
+  "mean_tree_height_ft": 44.83,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-08-30",
+  "segments_by_risk": {
+   "low": 70,
+   "medium": 2,
+   "high": 1,
+   "critical": 2
+  },
+  "open_findings": 210,
+  "open_work_orders": 57,
+  "mean_tree_height_ft": 44.8,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-08-31",
+  "segments_by_risk": {
+   "low": 69,
+   "medium": 1,
+   "high": 2,
+   "critical": 3
+  },
+  "open_findings": 211,
+  "open_work_orders": 59,
+  "mean_tree_height_ft": 44.8,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-09-01",
+  "segments_by_risk": {
+   "low": 69,
+   "medium": 1,
+   "high": 2,
+   "critical": 3
+  },
+  "open_findings": 210,
+  "open_work_orders": 59,
+  "mean_tree_height_ft": 44.8,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-09-02",
+  "segments_by_risk": {
+   "low": 70,
+   "medium": 2,
+   "high": 1,
+   "critical": 2
+  },
+  "open_findings": 208,
+  "open_work_orders": 57,
+  "mean_tree_height_ft": 44.74,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-09-03",
+  "segments_by_risk": {
+   "low": 70,
+   "medium": 2,
+   "high": 0,
+   "critical": 3
+  },
+  "open_findings": 207,
+  "open_work_orders": 56,
+  "mean_tree_height_ft": 44.74,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-09-04",
+  "segments_by_risk": {
+   "low": 69,
+   "medium": 3,
+   "high": 0,
+   "critical": 3
+  },
+  "open_findings": 207,
+  "open_work_orders": 56,
+  "mean_tree_height_ft": 44.73,
+  "flown_patrols": 3
+ },
+ {
+  "date": "2026-09-05",
+  "segments_by_risk": {
+   "low": 69,
+   "medium": 3,
+   "high": 0,
+   "critical": 3
+  },
+  "open_findings": 207,
+  "open_work_orders": 57,
+  "mean_tree_height_ft": 44.73,
+  "flown_patrols": 2
+ },
+ {
+  "date": "2026-09-06",
+  "segments_by_risk": {
+   "low": 68,
+   "medium": 4,
+   "high": 0,
+   "critical": 3
+  },
+  "open_findings": 209,
+  "open_work_orders": 59,
+  "mean_tree_height_ft": 44.73,
+  "flown_patrols": 3
+ },
+ {
+  "date": "2026-09-07",
+  "segments_by_risk": {
+   "low": 67,
+   "medium": 4,
+   "high": 1,
+   "critical": 3
+  },
+  "open_findings": 206,
+  "open_work_orders": 60,
+  "mean_tree_height_ft": 44.49,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-09-08",
+  "segments_by_risk": {
+   "low": 67,
+   "medium": 5,
+   "high": 1,
+   "critical": 2
+  },
+  "open_findings": 206,
+  "open_work_orders": 61,
+  "mean_tree_height_ft": 44.49,
+  "flown_patrols": 2
+ },
+ {
+  "date": "2026-09-09",
+  "segments_by_risk": {
+   "low": 67,
+   "medium": 5,
+   "high": 1,
+   "critical": 2
+  },
+  "open_findings": 202,
+  "open_work_orders": 59,
+  "mean_tree_height_ft": 44.42,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-09-10",
+  "segments_by_risk": {
+   "low": 69,
+   "medium": 3,
+   "high": 1,
+   "critical": 2
+  },
+  "open_findings": 201,
+  "open_work_orders": 58,
+  "mean_tree_height_ft": 44.42,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-09-11",
+  "segments_by_risk": {
+   "low": 69,
+   "medium": 4,
+   "high": 0,
+   "critical": 2
+  },
+  "open_findings": 202,
+  "open_work_orders": 56,
+  "mean_tree_height_ft": 44.42,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-09-12",
+  "segments_by_risk": {
+   "low": 70,
+   "medium": 3,
+   "high": 1,
+   "critical": 1
+  },
+  "open_findings": 203,
+  "open_work_orders": 56,
+  "mean_tree_height_ft": 44.42,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-09-13",
+  "segments_by_risk": {
+   "low": 71,
+   "medium": 2,
+   "high": 1,
+   "critical": 1
+  },
+  "open_findings": 202,
+  "open_work_orders": 55,
+  "mean_tree_height_ft": 44.4,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-09-14",
+  "segments_by_risk": {
+   "low": 72,
+   "medium": 1,
+   "high": 1,
+   "critical": 1
+  },
+  "open_findings": 202,
+  "open_work_orders": 57,
+  "mean_tree_height_ft": 44.4,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-09-15",
+  "segments_by_risk": {
+   "low": 72,
+   "medium": 1,
+   "high": 1,
+   "critical": 1
+  },
+  "open_findings": 202,
+  "open_work_orders": 57,
+  "mean_tree_height_ft": 44.4,
+  "flown_patrols": 2
+ },
+ {
+  "date": "2026-09-16",
+  "segments_by_risk": {
+   "low": 71,
+   "medium": 2,
+   "high": 1,
+   "critical": 1
+  },
+  "open_findings": 198,
+  "open_work_orders": 55,
+  "mean_tree_height_ft": 44.37,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-09-17",
+  "segments_by_risk": {
+   "low": 71,
+   "medium": 2,
+   "high": 1,
+   "critical": 1
+  },
+  "open_findings": 198,
+  "open_work_orders": 56,
+  "mean_tree_height_ft": 44.37,
+  "flown_patrols": 3
+ },
+ {
+  "date": "2026-09-18",
+  "segments_by_risk": {
+   "low": 71,
+   "medium": 2,
+   "high": 1,
+   "critical": 1
+  },
+  "open_findings": 195,
+  "open_work_orders": 56,
+  "mean_tree_height_ft": 44.35,
+  "flown_patrols": 2
+ },
+ {
+  "date": "2026-09-19",
+  "segments_by_risk": {
+   "low": 71,
+   "medium": 2,
+   "high": 0,
+   "critical": 2
+  },
+  "open_findings": 195,
+  "open_work_orders": 56,
+  "mean_tree_height_ft": 44.35,
+  "flown_patrols": 1
+ },
+ {
+  "date": "2026-09-20",
+  "segments_by_risk": {
+   "low": 70,
+   "medium": 3,
+   "high": 1,
+   "critical": 1
+  },
+  "open_findings": 194,
+  "open_work_orders": 53,
+  "mean_tree_height_ft": 44.33,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-09-21",
+  "segments_by_risk": {
+   "low": 70,
+   "medium": 3,
+   "high": 1,
+   "critical": 1
+  },
+  "open_findings": 194,
+  "open_work_orders": 54,
+  "mean_tree_height_ft": 44.33,
+  "flown_patrols": 2
+ },
+ {
+  "date": "2026-09-22",
+  "segments_by_risk": {
+   "low": 70,
+   "medium": 3,
+   "high": 1,
+   "critical": 1
+  },
+  "open_findings": 194,
+  "open_work_orders": 54,
+  "mean_tree_height_ft": 44.33,
+  "flown_patrols": 1
+ },
+ {
+  "date": "2026-09-23",
+  "segments_by_risk": {
+   "low": 70,
+   "medium": 3,
+   "high": 1,
+   "critical": 1
+  },
+  "open_findings": 192,
+  "open_work_orders": 52,
+  "mean_tree_height_ft": 44.32,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-09-24",
+  "segments_by_risk": {
+   "low": 70,
+   "medium": 3,
+   "high": 0,
+   "critical": 2
+  },
+  "open_findings": 193,
+  "open_work_orders": 52,
+  "mean_tree_height_ft": 44.32,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-09-25",
+  "segments_by_risk": {
+   "low": 70,
+   "medium": 3,
+   "high": 0,
+   "critical": 2
+  },
+  "open_findings": 194,
+  "open_work_orders": 55,
+  "mean_tree_height_ft": 44.32,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-09-26",
+  "segments_by_risk": {
+   "low": 71,
+   "medium": 2,
+   "high": 0,
+   "critical": 2
+  },
+  "open_findings": 194,
+  "open_work_orders": 55,
+  "mean_tree_height_ft": 44.31,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-09-27",
+  "segments_by_risk": {
+   "low": 71,
+   "medium": 2,
+   "high": 0,
+   "critical": 2
+  },
+  "open_findings": 195,
+  "open_work_orders": 59,
+  "mean_tree_height_ft": 44.31,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-09-28",
+  "segments_by_risk": {
+   "low": 71,
+   "medium": 2,
+   "high": 1,
+   "critical": 1
+  },
+  "open_findings": 196,
+  "open_work_orders": 59,
+  "mean_tree_height_ft": 44.31,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-09-29",
+  "segments_by_risk": {
+   "low": 71,
+   "medium": 2,
+   "high": 1,
+   "critical": 1
+  },
+  "open_findings": 197,
+  "open_work_orders": 59,
+  "mean_tree_height_ft": 44.31,
+  "flown_patrols": 2
+ },
+ {
+  "date": "2026-09-30",
+  "segments_by_risk": {
+   "low": 72,
+   "medium": 1,
+   "high": 1,
+   "critical": 1
+  },
+  "open_findings": 195,
+  "open_work_orders": 58,
+  "mean_tree_height_ft": 44.29,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-10-01",
+  "segments_by_risk": {
+   "low": 72,
+   "medium": 1,
+   "high": 1,
+   "critical": 1
+  },
+  "open_findings": 194,
+  "open_work_orders": 57,
+  "mean_tree_height_ft": 44.29,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-10-02",
+  "segments_by_risk": {
+   "low": 72,
+   "medium": 1,
+   "high": 1,
+   "critical": 1
+  },
+  "open_findings": 194,
+  "open_work_orders": 57,
+  "mean_tree_height_ft": 44.29,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-10-03",
+  "segments_by_risk": {
+   "low": 72,
+   "medium": 1,
+   "high": 1,
+   "critical": 1
+  },
+  "open_findings": 193,
+  "open_work_orders": 56,
+  "mean_tree_height_ft": 44.29,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-10-04",
+  "segments_by_risk": {
+   "low": 72,
+   "medium": 1,
+   "high": 1,
+   "critical": 1
+  },
+  "open_findings": 192,
+  "open_work_orders": 55,
+  "mean_tree_height_ft": 44.29,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-10-05",
+  "segments_by_risk": {
+   "low": 72,
+   "medium": 1,
+   "high": 1,
+   "critical": 1
+  },
+  "open_findings": 192,
+  "open_work_orders": 56,
+  "mean_tree_height_ft": 44.29,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-10-06",
+  "segments_by_risk": {
+   "low": 73,
+   "medium": 1,
+   "high": 0,
+   "critical": 1
+  },
+  "open_findings": 191,
+  "open_work_orders": 55,
+  "mean_tree_height_ft": 44.27,
+  "flown_patrols": 1
+ },
+ {
+  "date": "2026-10-07",
+  "segments_by_risk": {
+   "low": 73,
+   "medium": 1,
+   "high": 0,
+   "critical": 1
+  },
+  "open_findings": 190,
+  "open_work_orders": 54,
+  "mean_tree_height_ft": 44.27,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-10-08",
+  "segments_by_risk": {
+   "low": 74,
+   "medium": 1,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 185,
+  "open_work_orders": 53,
+  "mean_tree_height_ft": 44.11,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-10-09",
+  "segments_by_risk": {
+   "low": 74,
+   "medium": 1,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 189,
+  "open_work_orders": 55,
+  "mean_tree_height_ft": 44.11,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-10-10",
+  "segments_by_risk": {
+   "low": 74,
+   "medium": 1,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 188,
+  "open_work_orders": 55,
+  "mean_tree_height_ft": 44.11,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-10-11",
+  "segments_by_risk": {
+   "low": 74,
+   "medium": 1,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 188,
+  "open_work_orders": 56,
+  "mean_tree_height_ft": 44.11,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-10-12",
+  "segments_by_risk": {
+   "low": 74,
+   "medium": 1,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 189,
+  "open_work_orders": 58,
+  "mean_tree_height_ft": 44.11,
+  "flown_patrols": 3
+ },
+ {
+  "date": "2026-10-13",
+  "segments_by_risk": {
+   "low": 74,
+   "medium": 1,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 188,
+  "open_work_orders": 57,
+  "mean_tree_height_ft": 44.11,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-10-14",
+  "segments_by_risk": {
+   "low": 74,
+   "medium": 1,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 185,
+  "open_work_orders": 55,
+  "mean_tree_height_ft": 44.1,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-10-15",
+  "segments_by_risk": {
+   "low": 74,
+   "medium": 1,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 187,
+  "open_work_orders": 55,
+  "mean_tree_height_ft": 44.1,
+  "flown_patrols": 3
+ },
+ {
+  "date": "2026-10-16",
+  "segments_by_risk": {
+   "low": 74,
+   "medium": 1,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 185,
+  "open_work_orders": 55,
+  "mean_tree_height_ft": 44.1,
+  "flown_patrols": 2
+ },
+ {
+  "date": "2026-10-17",
+  "segments_by_risk": {
+   "low": 73,
+   "medium": 2,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 184,
+  "open_work_orders": 57,
+  "mean_tree_height_ft": 44.1,
+  "flown_patrols": 3
+ },
+ {
+  "date": "2026-10-18",
+  "segments_by_risk": {
+   "low": 73,
+   "medium": 2,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 182,
+  "open_work_orders": 56,
+  "mean_tree_height_ft": 44.08,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-10-19",
+  "segments_by_risk": {
+   "low": 74,
+   "medium": 1,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 183,
+  "open_work_orders": 57,
+  "mean_tree_height_ft": 44.08,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-10-20",
+  "segments_by_risk": {
+   "low": 74,
+   "medium": 1,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 183,
+  "open_work_orders": 57,
+  "mean_tree_height_ft": 44.08,
+  "flown_patrols": 1
+ },
+ {
+  "date": "2026-10-21",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 181,
+  "open_work_orders": 55,
+  "mean_tree_height_ft": 44.07,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-10-22",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 179,
+  "open_work_orders": 53,
+  "mean_tree_height_ft": 44.07,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-10-23",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 180,
+  "open_work_orders": 53,
+  "mean_tree_height_ft": 44.06,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-10-24",
+  "segments_by_risk": {
+   "low": 74,
+   "medium": 1,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 179,
+  "open_work_orders": 55,
+  "mean_tree_height_ft": 44.06,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-10-25",
+  "segments_by_risk": {
+   "low": 74,
+   "medium": 1,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 177,
+  "open_work_orders": 53,
+  "mean_tree_height_ft": 44.06,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-10-26",
+  "segments_by_risk": {
+   "low": 74,
+   "medium": 1,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 177,
+  "open_work_orders": 53,
+  "mean_tree_height_ft": 44.06,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-10-27",
+  "segments_by_risk": {
+   "low": 74,
+   "medium": 1,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 177,
+  "open_work_orders": 53,
+  "mean_tree_height_ft": 44.06,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-10-28",
+  "segments_by_risk": {
+   "low": 74,
+   "medium": 1,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 175,
+  "open_work_orders": 51,
+  "mean_tree_height_ft": 44.04,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-10-29",
+  "segments_by_risk": {
+   "low": 74,
+   "medium": 1,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 175,
+  "open_work_orders": 51,
+  "mean_tree_height_ft": 44.04,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-10-30",
+  "segments_by_risk": {
+   "low": 74,
+   "medium": 1,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 172,
+  "open_work_orders": 49,
+  "mean_tree_height_ft": 44.02,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-10-31",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 173,
+  "open_work_orders": 49,
+  "mean_tree_height_ft": 44.02,
+  "flown_patrols": 2
+ },
+ {
+  "date": "2026-11-01",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 168,
+  "open_work_orders": 45,
+  "mean_tree_height_ft": 43.96,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-11-02",
+  "segments_by_risk": {
+   "low": 74,
+   "medium": 1,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 169,
+  "open_work_orders": 46,
+  "mean_tree_height_ft": 43.96,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-11-03",
+  "segments_by_risk": {
+   "low": 74,
+   "medium": 1,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 169,
+  "open_work_orders": 46,
+  "mean_tree_height_ft": 43.96,
+  "flown_patrols": 1
+ },
+ {
+  "date": "2026-11-04",
+  "segments_by_risk": {
+   "low": 74,
+   "medium": 1,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 166,
+  "open_work_orders": 44,
+  "mean_tree_height_ft": 43.94,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-11-05",
+  "segments_by_risk": {
+   "low": 74,
+   "medium": 1,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 166,
+  "open_work_orders": 44,
+  "mean_tree_height_ft": 43.94,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-11-06",
+  "segments_by_risk": {
+   "low": 73,
+   "medium": 1,
+   "high": 1,
+   "critical": 0
+  },
+  "open_findings": 167,
+  "open_work_orders": 43,
+  "mean_tree_height_ft": 43.93,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-11-07",
+  "segments_by_risk": {
+   "low": 73,
+   "medium": 1,
+   "high": 1,
+   "critical": 0
+  },
+  "open_findings": 166,
+  "open_work_orders": 42,
+  "mean_tree_height_ft": 43.93,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-11-08",
+  "segments_by_risk": {
+   "low": 73,
+   "medium": 1,
+   "high": 1,
+   "critical": 0
+  },
+  "open_findings": 166,
+  "open_work_orders": 42,
+  "mean_tree_height_ft": 43.93,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-11-09",
+  "segments_by_risk": {
+   "low": 74,
+   "medium": 1,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 165,
+  "open_work_orders": 41,
+  "mean_tree_height_ft": 43.93,
+  "flown_patrols": 3
+ },
+ {
+  "date": "2026-11-10",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 165,
+  "open_work_orders": 41,
+  "mean_tree_height_ft": 43.93,
+  "flown_patrols": 3
+ },
+ {
+  "date": "2026-11-11",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 163,
+  "open_work_orders": 39,
+  "mean_tree_height_ft": 43.92,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-11-12",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 162,
+  "open_work_orders": 38,
+  "mean_tree_height_ft": 43.92,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-11-13",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 162,
+  "open_work_orders": 36,
+  "mean_tree_height_ft": 43.86,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-11-14",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 162,
+  "open_work_orders": 37,
+  "mean_tree_height_ft": 43.86,
+  "flown_patrols": 1
+ },
+ {
+  "date": "2026-11-15",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 163,
+  "open_work_orders": 38,
+  "mean_tree_height_ft": 43.86,
+  "flown_patrols": 1
+ },
+ {
+  "date": "2026-11-16",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 163,
+  "open_work_orders": 39,
+  "mean_tree_height_ft": 43.86,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-11-17",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 163,
+  "open_work_orders": 39,
+  "mean_tree_height_ft": 43.86,
+  "flown_patrols": 1
+ },
+ {
+  "date": "2026-11-18",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 160,
+  "open_work_orders": 37,
+  "mean_tree_height_ft": 43.83,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-11-19",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 158,
+  "open_work_orders": 35,
+  "mean_tree_height_ft": 43.83,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-11-20",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 159,
+  "open_work_orders": 34,
+  "mean_tree_height_ft": 43.82,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-11-21",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 158,
+  "open_work_orders": 33,
+  "mean_tree_height_ft": 43.82,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-11-22",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 156,
+  "open_work_orders": 34,
+  "mean_tree_height_ft": 43.81,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-11-23",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 156,
+  "open_work_orders": 35,
+  "mean_tree_height_ft": 43.81,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-11-24",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 156,
+  "open_work_orders": 35,
+  "mean_tree_height_ft": 43.81,
+  "flown_patrols": 3
+ },
+ {
+  "date": "2026-11-25",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 154,
+  "open_work_orders": 33,
+  "mean_tree_height_ft": 43.8,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-11-26",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 153,
+  "open_work_orders": 32,
+  "mean_tree_height_ft": 43.8,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-11-27",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 152,
+  "open_work_orders": 30,
+  "mean_tree_height_ft": 43.8,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-11-28",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 152,
+  "open_work_orders": 29,
+  "mean_tree_height_ft": 43.8,
+  "flown_patrols": 1
+ },
+ {
+  "date": "2026-11-29",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 151,
+  "open_work_orders": 28,
+  "mean_tree_height_ft": 43.76,
+  "flown_patrols": 1
+ },
+ {
+  "date": "2026-11-30",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 153,
+  "open_work_orders": 30,
+  "mean_tree_height_ft": 43.76,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-12-01",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 153,
+  "open_work_orders": 30,
+  "mean_tree_height_ft": 43.76,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-12-02",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 151,
+  "open_work_orders": 30,
+  "mean_tree_height_ft": 43.75,
+  "flown_patrols": 1
+ },
+ {
+  "date": "2026-12-03",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 150,
+  "open_work_orders": 29,
+  "mean_tree_height_ft": 43.75,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-12-04",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 152,
+  "open_work_orders": 28,
+  "mean_tree_height_ft": 43.74,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-12-05",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 151,
+  "open_work_orders": 28,
+  "mean_tree_height_ft": 43.74,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-12-06",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 149,
+  "open_work_orders": 25,
+  "mean_tree_height_ft": 43.73,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-12-07",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 149,
+  "open_work_orders": 25,
+  "mean_tree_height_ft": 43.73,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-12-08",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 149,
+  "open_work_orders": 26,
+  "mean_tree_height_ft": 43.73,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-12-09",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 146,
+  "open_work_orders": 23,
+  "mean_tree_height_ft": 43.73,
+  "flown_patrols": 3
+ },
+ {
+  "date": "2026-12-10",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 146,
+  "open_work_orders": 23,
+  "mean_tree_height_ft": 43.73,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-12-11",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 143,
+  "open_work_orders": 20,
+  "mean_tree_height_ft": 43.73,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-12-12",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 143,
+  "open_work_orders": 20,
+  "mean_tree_height_ft": 43.73,
+  "flown_patrols": 0
+ },
+ {
+  "date": "2026-12-13",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 141,
+  "open_work_orders": 19,
+  "mean_tree_height_ft": 43.72,
+  "flown_patrols": 4
+ },
+ {
+  "date": "2026-12-14",
+  "segments_by_risk": {
+   "low": 75,
+   "medium": 0,
+   "high": 0,
+   "critical": 0
+  },
+  "open_findings": 141,
+  "open_work_orders": 20,
+  "mean_tree_height_ft": 43.72,
+  "flown_patrols": 3
+ }
+]

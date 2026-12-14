@@ -1,0 +1,5 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+out/pilot/*.json
+!out/pilot/risk_history.json
